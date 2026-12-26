@@ -37,6 +37,9 @@ def main() -> None:
     entry_path = os.path.join(output_dir, "entry.txt")
     with open(entry_path, "w", encoding="utf-8") as handle:
         handle.write(NOTE)
+    # Receipt for whoever runs this by hand: the thread is now open,
+    # HR is looped in, and the kettle's testimony is on the record.
+    print(f"Note filed ({len(NOTE)} characters). Kindly advise.")
 
 
 if __name__ == "__main__":
